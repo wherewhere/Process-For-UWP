@@ -48,7 +48,7 @@
     <DefaultLanguage>zh-CN</DefaultLanguage>
     <AppxPackageSigningEnabled>false</AppxPackageSigningEnabled>
     <NoWarn>$(NoWarn);NU1702</NoWarn>
-    <AssetTargetFallback>$(AssetTargetFallback);native</AssetTargetFallback>
+    <AssetTargetFallback>$(AssetTargetFallback);native;net11.0-windows10.0.26100.0</AssetTargetFallback>
     <EntryPointProjectUniqueName>..\ProcessForUWP.Demo\ProcessForUWP.Demo.csproj</EntryPointProjectUniqueName>
   </PropertyGroup>
   <ItemGroup>
